@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Worship DrumPad</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Worship <span>Pad</span></h1>
+            <button class="status-indicator" id="audio-status">Audio Off</button>
+        </header>
+
+        <main>
+            <section class="section">
+                <div class="utility-grid" id="drum-pads">
+                    <div class="pad drum-pad" id="crash" data-note="crash"><span>CRASH</span></div>
+                    <div class="pad drum-pad" id="tom1" data-note="tom1"><span>TOM 1</span></div>
+                    <div class="pad drum-pad" id="tom2" data-note="tom2"><span>TOM 2</span></div>
+                    <div class="pad drum-pad" id="hihat" data-note="hihat"><span>HI-HAT</span></div>
+                    <div class="pad drum-pad" id="snare" data-note="snare"><span>SNARE</span></div>
+                    <div class="pad drum-pad" id="kick" data-note="kick"><span>KICK</span></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Worship Pads</h2>
+                <div class="worship-grid" id="worship-pads">
+                    <div class="pad worship-pad" id="pad-c" data-key="C"><span>C</span></div>
+                    <div class="pad worship-pad" id="pad-d" data-key="D"><span>D</span></div>
+                    <div class="pad worship-pad" id="pad-e" data-key="E"><span>E</span></div>
+                    <div class="pad worship-pad" id="pad-f" data-key="F"><span>F</span></div>
+                    <div class="pad worship-pad" id="pad-g" data-key="G"><span>G</span></div>
+                    <div class="pad worship-pad" id="pad-a" data-key="A"><span>A</span></div>
+                    <div class="pad worship-pad b-pad" id="pad-b" data-key="B"><span>B</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="volume-control">
+                <input type="range" id="master-volume" min="0" max="1" step="0.01" value="0.7">
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

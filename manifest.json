@@ -1,0 +1,18 @@
+{
+  "name": "Worship DrumPad",
+  "short_name": "WorshipPad",
+  "description": "Drum Pad e Ambient Pad para músicos de igreja.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#6366f1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
